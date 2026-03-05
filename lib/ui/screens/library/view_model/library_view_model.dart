@@ -29,4 +29,9 @@ class LibraryViewModel extends ChangeNotifier {
   void playSong(Song song) {
     playerState.start(song);
   }
+
+  @override
+  void dispose() {
+    super.dispose();
+  }
 }

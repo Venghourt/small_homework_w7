@@ -11,10 +11,8 @@ class LibraryContent extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // get view model
     LibraryViewModel viewModel = context.watch<LibraryViewModel>();
 
-    // get app settings
     AppSettingsState settingsState = context.read<AppSettingsState>();
 
     return Container(
